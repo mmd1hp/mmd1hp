@@ -1,4 +1,4 @@
-# 👋 Hey, I'm mmd1hp
+# 👋 Hey, I'm MMD1hp
 
 💻 **Cybersecurity Student | Red Teamer in Progress | Always Grinding**
 
@@ -13,8 +13,8 @@
 ---
 
 ### 🛠️ Tech Stack
-**Languages:** Python, Bash, C, Java  
-**Security Tools:** Burp Suite, Nmap, Metasploit, Wireshark, Aircrack-ng  
+**Languages:** Python, Bash, C, Java, RUST  
+**Security Tools:** Burp Suite
 **Other:** Linux, Git, Docker
 
 ---
