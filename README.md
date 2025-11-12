@@ -1,4 +1,4 @@
-# 👋 Hey, I'm MMD1hp
+# 👋 Hey, I'm mmd1hp
 
 💻 **Cybersecurity Student | Red Teamer in Progress | Always Grinding**
 
