@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Mohamed Tarek
+# 👋 Hey, I'm mmd1hp
 
 💻 **Cybersecurity Student | Red Teamer in Progress | Always Grinding**
 
@@ -20,8 +20,8 @@
 ---
 
 ### 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=mmd1hp&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mmd1hp&layout=compact&theme=tokyonight)
 
 ---
 
